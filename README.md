@@ -19,25 +19,6 @@ Chạy file `run_all.bat` để tự động tạo môi trường ảo, cài th�
 - Website: http://localhost:5173
 - API Docs: http://localhost:8000/docs
 
-## Chạy thủ công
-
-### Backend
-```bash
-cd backend
-python -m venv .venv
-.venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-cp ../.env.example .env
-python -m scripts.bootstrap
-uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
-```
-
-### Frontend
-```bash
-cd frontend
-npm install
-npm run dev
-```
 
 ## Hình ảnh sản phẩm
 Giải nén gói ảnh sản phẩm vào `frontend/public/images/` (đường dẫn: `frontend/public/images/products/...`).
